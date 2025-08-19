@@ -1,0 +1,6 @@
+{
+  "appTitle": "habbit_raker",
+  "@appTitle": {
+    "description": "The title of the application"
+  }
+}
